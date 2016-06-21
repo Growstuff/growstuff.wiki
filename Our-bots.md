@@ -17,4 +17,4 @@ For reviewers, the thing to know is:
 
 `@homu-gs r-` is how you say it's not
 
-[More instructions here](http://mackenzie.morgan.name:54856/)
+[More instructions here](http://mackenzie.morgan.name:54856/).

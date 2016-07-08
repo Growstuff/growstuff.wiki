@@ -4,32 +4,32 @@ Most of what you're looking for here is: does it generally look okay? We can't b
 
 ## Homepage
 
-header formatting
-footer formatting
+* header formatting
+* footer formatting
 
 ## Login etc
 
-Sign up for account and confirm (if possible)
-Login
-Logout
-Forget password
+* Sign up for account and confirm (if possible)
+* Login
+* Logout
+* Forget password
 
 ## Crops
 
-Crop homepage
-Single crop page
-Add a new crop
-Edit a crop
-Delete a crop
+* Crop homepage
+* Single crop page
+* Add a new crop
+* Edit a crop
+* Delete a crop
 
 ## Members
 
-Member index page
-Individual member page
+* Member index page
+* Individual member page
 
 ## RSS feeds
 
-On site index page, check auto-discovery links in header
-==> should include updates and crops
-On an individual members' page, check autodiscovery links in header
-==> should include link to member's own RSS feed
+* On site index page, check auto-discovery links in header
+  * should include updates and crops
+* On an individual members' page, check autodiscovery links in header
+  * should include link to member's own RSS feed

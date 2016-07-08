@@ -6,9 +6,10 @@
  * [[Technology stack]] (what Growstuff runs on)
  * [[Databases]]
  * [[Code tour]]
- * [[Development process]]
 
-### Development process overview
+### Development process
+
+ * [[Development process overview]]
  * [[Pairing]]
  * [[Testing]]
  * [[DevOps]]

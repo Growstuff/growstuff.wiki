@@ -1,5 +1,5 @@
-* [[Version 0]] (current)
-* [[Version 1]] (draft/planning phase)
+* [[API Version 0]] (current)
+* [[API Version 1]] (draft/planning phase)
 
 ## License
 

@@ -38,4 +38,4 @@ Localharvest	Sources of locally grown food (Australia)	Custom	non-free	No	No	non
 ## Notes
 
 "Structured data" means that the information about plants/crops is stored in a structured form and can be queried.
-"API" means that there is an API for third parties to query the structured data.
+"API" means that there is an [[API]] for third parties to query the structured data.

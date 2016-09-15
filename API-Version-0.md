@@ -17,18 +17,17 @@ In short, the only recommended use of this "version 0" API is to "GET" lists of 
 
 Here's a list of most of the things we keep in our database, and how you can access JSON representations of them via our API.
 Wherever this table says "ID" you can replace it with either a numeric ID, or the slug for an object, eg. "skud-backyard" for a garden or "popcorn" for a crop.
-```
-What?	List (HTML, human-readable)	List (JSON)	Single item (JSON)
-Crops	/crops	/crops.json	/crops/ID.json
-Gardens	/gardens	/gardens.json	/gardens/ID.json
-Plantings	/plantings	/plantings.json	/plantings/ID.json
-Seeds	/seeds	/seeds.json	/seeds/ID.json
-Posts	/posts	/posts.json	/posts/ID.json
-Comments	/comments	/comments.json	/comments/ID.json
-Photos	/photos	/photos.json	/photos/ID.json
-Places	/places	/places.json (mappable items)	/places/ANYWHERE.json (mappable items near the specified place)
-List by owner
-```
+
+| what?     | List (HTML, human-readable) | List (JSON)                    | Single item (JSON)                                               |
+|-----------|-----------------------------|--------------------------------|------------------------------------------------------------------|
+| Crops     | /crops                      | /crops.json                    | /crops/ID.json                                                   |
+| Gardens   | /gardens                    | /gardens.json                  | /gardens/ID.json                                                 |
+| Plantings | /plantings                  | /plantings.json                | /plantings/ID.json                                               |
+| Seeds     | /seeds                      | /seeds.json                    | /seeds/ID.json                                                   |
+| Posts     | /posts                      | /posts.json                    | /posts/ID.json                                                   |
+| Comments  | /comments                   | /comments.json                 | /comments/ID.json                                                |
+| Photos    | /photos                     | /photos.json                   | /photos/ID.json                                                  |
+| Places    | /places                     | /places.json  (mappable items) | /places/ANYWHERE.json  (mappable items near the specified place) |
 
 For the following types of objects, you can get a list by owner/author, i.e. the member who created the thing. Replace "ID" with the numeric ID or the slug for the member in question. (The slug is, generally speaking, the login name all in lower case.)
 ```

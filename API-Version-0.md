@@ -30,14 +30,15 @@ Wherever this table says "ID" you can replace it with either a numeric ID, or th
 | Places    | /places                     | /places.json  (mappable items) | /places/ANYWHERE.json  (mappable items near the specified place) |
 
 For the following types of objects, you can get a list by owner/author, i.e. the member who created the thing. Replace "ID" with the numeric ID or the slug for the member in question. (The slug is, generally speaking, the login name all in lower case.)
-```
-What?	HTML	JSON
-Gardens	/gardens/owner/ID	/gardens/owner/ID.json
-Plantings	/plantings/owner/ID	/plantings/owner/ID.json
-Seeds	/seeds/owner/ID	/seeds/owner/ID.json
-Posts	/posts/author/ID	/posts/author/ID.json
-NOTE that posts uses "author" rather than "owner".
-```
+
+| What?     	| HTML                	| JSON                     	|
+|-----------	|---------------------	|--------------------------	|
+| Gardens   	| /gardens/owner/ID   	| /gardens/owner/ID.json   	|
+| Plantings 	| /plantings/owner/ID 	| /plantings/owner/ID.json 	|
+| Seeds     	| /seeds/owner/ID     	| /seeds/owner/ID.json     	|
+| Posts     	| /posts/author/ID    	| /posts/author/ID.json    	|
+
+NOTE: posts uses "author" rather than "owner".
 
 ### Pagination
 

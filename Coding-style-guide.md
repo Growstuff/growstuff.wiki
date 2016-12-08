@@ -13,3 +13,9 @@ class AccountTypesController < ApplicationController
 ```
 
 See https://github.com/Growstuff/growstuff/pull/1124/files
+
+## Views
+We prefer feature tests over unit tests for views.
+
+See https://github.com/Growstuff/growstuff/pull/421
+

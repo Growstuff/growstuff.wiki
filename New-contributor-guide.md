@@ -22,7 +22,7 @@ To start contributing to Growstuff, you'll need to get the code and get a Ruby d
 
 If you're using Mac OS X and installed PostgreSQL using Postgres.app, run this:
 ```
-gem install pg -v '0.18.4' -- --with-pg-config=/Applications/Postgres.app/Contents/Versions/latest/bin/pg_config
+gem install pg -v '0.19.0' -- --with-pg-config=/Applications/Postgres.app/Contents/Versions/latest/bin/pg_config
 ```
 
 1. Run `bundle install` to install all the remaining dependencies.

@@ -28,6 +28,7 @@ gem install pg -v '0.19.0' -- --with-pg-config=/Applications/Postgres.app/Conten
 1. Run `bundle install` to install all the remaining dependencies.
 1. Create your test database: `RAILS_ENV=development rake db:create`
 1. Setup your test database: `RAILS_ENV=development rake db:setup`
+1. Copy the example configuration file `config/application.yml.example` to `config/application.yml`. This file contains API tokens and other secrets which vary from developer to developer, so we can't keep it in version control.
 
 
 # Test it

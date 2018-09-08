@@ -18,6 +18,19 @@ To start contributing to Growstuff, you'll need to get the code and get a Ruby d
 1. Create a Ruby gemset. This holds the packages you need for growstuff separate from everything else. Run `rvm gemset create $(< .ruby-gemset)`
 1. Install Bundler: `gem install bundle`
 
+# Install elastic search
+
+Ubuntu linux instruction:
+https://www.elastic.co/guide/en/elasticsearch/reference/current/deb.html
+
+# Install Phantomjs
+Needed for the tests to run
+
+Ubuntu Linux:
+```
+sudo apt install phantomjs
+```
+
 # Install Growstuff
 
 If you're using Mac OS X and installed PostgreSQL using Postgres.app, run this:

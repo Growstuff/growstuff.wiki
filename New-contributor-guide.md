@@ -23,13 +23,9 @@ To start contributing to Growstuff, you'll need to get the code and get a Ruby d
 Ubuntu linux instruction:
 https://www.elastic.co/guide/en/elasticsearch/reference/current/deb.html
 
-# Install Phantomjs
-Needed for the tests to run
+# Install Chrome browser
 
-Ubuntu Linux:
-```
-sudo apt install phantomjs
-```
+This is used (headless) when running the tests/specs
 
 # Install Growstuff
 

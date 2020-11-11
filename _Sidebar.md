@@ -1,1 +1,1 @@
-Tired, say goodbye to my brother.
+My brother is أخي متعب I won't forget you.

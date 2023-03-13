@@ -6,7 +6,13 @@ To start contributing to Growstuff, you'll need to get the code and get a Ruby d
 1. [Set up Git](https://help.github.com/articles/set-up-git/)
 1. Click the "Fork" button above to [fork this repo](https://help.github.com/articles/fork-a-repo/)
 
-# Install web development environment
+# Codespaces
+
+The easiest way to get hacking is to start a new codespace.
+
+Once the container is built, start your application and [login](https://github.com/Growstuff/growstuff/blob/dev/db/seeds.rb#L96)
+
+# Local Development from scratch
 
 ## Database
 

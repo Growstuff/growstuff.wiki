@@ -22,7 +22,8 @@ Once the container is built, start your application and [login](https://github.c
 1. Install [rvm](http://rvm.io)
 1. Use rvm to install Ruby. In a terminal, go to your growstuff directory and run `rvm install $(< .ruby-version)`
 1. Create a Ruby gemset. This holds the packages you need for growstuff separate from everything else. Run `rvm gemset create $(< .ruby-gemset)`
-1. Install Bundler: `gem install bundle`
+1. Install Bundler: `gem install bundler`
+1. Install the gems: `bundle install`
 
 # Install elastic search
 

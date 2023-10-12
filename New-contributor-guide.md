@@ -25,6 +25,9 @@ Once the container is built, start your application and [login](https://github.c
 1. Install Bundler: `gem install bundler`
 1. Install the gems: `bundle install`
 
+### Mac OS notes
+You'll need to `brew install shared-mime-info` before running `bundle install`
+
 # Install elastic search
 
 Ubuntu linux instruction:

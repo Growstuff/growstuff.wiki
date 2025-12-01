@@ -8,5 +8,8 @@ Growstuff contains data (photos) from GBIF users, under an open licence ([CC-BY-
 
 Growstuff contains data from the Australian Food Composition Database by [Food Standards Australia New Zealand](https://www.foodstandards.gov.au/legal-policies/copyright) under a CC-BY 4.0 license.
 
+Growstuff may contain data from [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Copyrights) under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Growstuff may contain data from [Wikidata](https://wikidata.org) under [CC-0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 See also: [[Open source]], [[Importing]]

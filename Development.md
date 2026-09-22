@@ -13,7 +13,6 @@
  * [[Pairing]]
  * [[Testing]]
  * [[DevOps]]
-   * [[Travis CI]]
  * Other process stuff
    * [[Passing]] on tasks
    * [[Coding style guide]]
@@ -42,8 +41,3 @@ Things to help you do what you need to do!
  * [[Mandrill]]
  * [[Security]]
  * [[Caching]]
-
-### Other
-
- * [[Bootstrap 3]]
- * [[Rails 4]]

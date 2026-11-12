@@ -1,10 +1,7 @@
-# Claimbot
+# Cropbot
 
-@claimbot-gs lets you call dibs on an issue. You can do this by using the word "claim", "claimed", or "claiming" in your comment. For instance "I'm claiming this one."
+https://www.growstuff.org/members/cropbot is our general data management bot, who imports various datasets from external areas or performs administrative actions on our behalf
 
-Claimbot can also set labels on issues and PRs. Use `##` on a line to trigger it. For instance:
+# Dependabot
 
-`## curated: beginner` will set the 'curated: beginner' label on the issue.
-
-[More detailed instructions here](https://github.com/afuna/ghi-assist/blob/master/README.md).
-
+https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/dependabot-quickstart

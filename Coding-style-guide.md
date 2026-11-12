@@ -1,3 +1,7 @@
+## General
+
+Lean on rubocop to do the hard work
+
 ## Controllers
 Rely on Devise's ```load_resource``` or ```load_and_authorise_resource``` where possible.
 
